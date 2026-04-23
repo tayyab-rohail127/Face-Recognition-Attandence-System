@@ -167,7 +167,7 @@ threshold = 0.6
 
 ## 🧑‍💻 Author
 
-**Anwaar Muhammad**
+**Tayyab Rohail**
 
 ---
 
